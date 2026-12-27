@@ -31,6 +31,7 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
     'rest_framework',
+    'drf_spectacular',
 
 
     'users',
@@ -168,7 +169,7 @@ REST_FRAMEWORK = {
     ),
 
     # for api documentation
-    'DEFAULT_SCHEMA_CLASS': 'rest_framework.schemas.coreapi.AutoSchema',
+    'DEFAULT_SCHEMA_CLASS': 'drf_spectacular.openapi.AutoSchema',
 }
 
 AUTHENTICATION_BACKENDS = (
@@ -250,3 +251,8 @@ EMAIL_HOST_PASSWORD = config('EMAIL_HOST_PASSWORD')
 # AWS_DEFAULT_ACL = None
 # AWS_S3_REGION_NAME = 'ap-south-1'
 # AWS_S3_SIGNATURE_VERSION = 's3v4'
+
+SPECTACULAR_SETTINGS = {'TITLE': 'VITA-API', 'VERSION': '1.0.0'}
+
+# Keep the primary key type the existing migrations were created with
+DEFAULT_AUTO_FIELD = 'django.db.models.AutoField'

@@ -1,6 +1,6 @@
 from django.contrib import admin
 from django.urls import path, include
-from rest_framework.documentation import include_docs_urls
+from drf_spectacular.views import SpectacularAPIView, SpectacularSwaggerView
 from django.conf import settings
 from django.conf.urls.static import static
 
@@ -21,7 +21,8 @@ urlpatterns = [
     path('api-auth/', include('rest_framework.urls'), name='rest_framework'),
 
     # for api docs
-    path('docs/', include_docs_urls(title='VITA-API')),
+    path('docs/', SpectacularSwaggerView.as_view(url_name='schema'), name='docs'),
+    path('schema/', SpectacularAPIView.as_view(), name='schema'),
 ]
 
 urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)

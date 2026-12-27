@@ -1,0 +1,12 @@
+Django>=5.2,<5.3
+djangorestframework
+django-cors-headers
+django-oauth-toolkit
+drf-social-oauth2
+social-auth-app-django
+django-storages
+boto3
+braintree
+python-decouple
+Pillow
+drf-spectacular
