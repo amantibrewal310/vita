@@ -46,7 +46,7 @@ function VideoPreplay() {
 			.split(' ')
 			.join('+');
 		const baseurl = `https://www.googleapis.com/youtube/v3/search`;
-		const key = `AIzaSyCZy2OBsSgT6FkZbyefZbZT_-Im11dzsbs`;
+		const key = import.meta.env.REACT_APP_YOUTUBE_API_KEY;
 		const maxResults = 10;
 		const url = `${baseurl}?part=snippet&key=${key}&type=video&q=${q},trailer&order=viewCount&maxResults=${maxResults}`;
 
