@@ -2,6 +2,14 @@
 A on demand Video Streaming platform.
 Live: https://vita-stream.herokuapp.com/
 
+## Launch video
+
+[![Vita launch video poster](docs/launch.jpg)](https://github.com/amantibrewal310/vita/releases/download/launch-video/vita-launch.mp4)
+
+[A 25-second trailer that hits its own paywall.](https://github.com/amantibrewal310/vita/releases/download/launch-video/vita-launch.mp4)
+The screens are recreated from this repo's code with placeholder data. Music is "Happy Beats /
+Business Moves Vol. 12" by Sascha Ende ([ende.app](https://ende.app/en)), CC BY 4.0.
+
 ## How to run?
 * Clone the Repository.
 * Make a virtual environment.
